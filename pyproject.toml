@@ -1,0 +1,27 @@
+[project]
+name = "stride"
+version = "1.0.0"
+description = "Running-gait biomechanics from CMU motion capture: joint angles, cadence, stride, vertical oscillation and symmetry, with a chronophotography web demo."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Alex Costrita" }]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "typst==0.15.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

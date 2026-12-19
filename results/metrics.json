@@ -1,0 +1,1331 @@
+{
+ "data": {
+  "source": "CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu",
+  "acknowledgment": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "fps": 120.0,
+  "units_to_m": 0.05644444444444444
+ },
+ "method": {
+  "lowpass_hz": 12.0,
+  "contact_speed_m_s": 1.0,
+  "contact_height_m": 0.05,
+  "min_contact_s": 0.08,
+  "max_gap_s": 0.025
+ },
+ "groups": {
+  "S09": {
+   "label": "Subject 09, run",
+   "subject": "09",
+   "trials": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "11"
+   ],
+   "n_steps": 20,
+   "n_strides": 10,
+   "n_contacts": 22,
+   "speed_m_s": {
+    "mean": 3.5161364493436706,
+    "sd": 0.06460709056841371,
+    "n": 10
+   },
+   "stride_speed_m_s": {
+    "mean": 3.519805582920759,
+    "sd": 0.06739371819525636,
+    "n": 10
+   },
+   "cadence_spm": {
+    "mean": 158.99093297806004,
+    "sd": 3.408024727257563,
+    "n": 20
+   },
+   "step_time_s": {
+    "mean": 0.37754597014247915,
+    "sd": 0.008152579304245294,
+    "n": 20
+   },
+   "step_length_m": {
+    "mean": 1.328865749432665,
+    "sd": 0.03008270089253403,
+    "n": 20
+   },
+   "stride_time_s": {
+    "mean": 0.7574051302357674,
+    "sd": 0.015722292029552852,
+    "n": 10
+   },
+   "stride_length_m": {
+    "mean": 2.6654861658981672,
+    "sd": 0.055647903221553746,
+    "n": 10
+   },
+   "contact_time_s": {
+    "mean": 0.2098231583137412,
+    "sd": 0.010339740966730923,
+    "n": 22
+   },
+   "flight_time_s": {
+    "mean": 0.16839550824964536,
+    "sd": 0.010420991108032388,
+    "n": 20
+   },
+   "duty_factor": {
+    "mean": 0.28117934386428967,
+    "sd": 0.013641082805403177,
+    "n": 10
+   },
+   "toe_off_pct": {
+    "mean": 28.11793438642897,
+    "sd": 1.3641082805403166,
+    "n": 10
+   },
+   "vertical_oscillation_m": {
+    "mean": 0.08356860344963975,
+    "sd": 0.010214317885728892,
+    "n": 20
+   },
+   "cv_pct": {
+    "stride_time_s": 2.075810078637673,
+    "stride_length_m": 2.0877205792138307,
+    "step_time_s": 2.1593607001469666,
+    "step_length_m": 2.263787813432417,
+    "contact_time_s": 4.927835921366826
+   },
+   "n_cycles": {
+    "l": 3,
+    "r": 7
+   },
+   "angles_deg": {
+    "knee_at_strike": {
+     "mean": 23.505840014305655,
+     "sd": 2.442182012012189,
+     "n": 10
+    },
+    "knee_peak_stance": {
+     "mean": 43.49197031975956,
+     "sd": 1.4576333992576234,
+     "n": 10
+    },
+    "knee_peak_swing": {
+     "mean": 111.43802077752727,
+     "sd": 4.074474388619813,
+     "n": 10
+    },
+    "knee_at_toe_off": {
+     "mean": 12.04691003938864,
+     "sd": 2.8807711883946157,
+     "n": 10
+    },
+    "hip_at_strike": {
+     "mean": 27.97994711564933,
+     "sd": 1.3113728787484904,
+     "n": 10
+    },
+    "hip_peak_flexion": {
+     "mean": 46.05749814690476,
+     "sd": 3.357971877099433,
+     "n": 10
+    },
+    "hip_peak_extension": {
+     "mean": -29.240469892448225,
+     "sd": 2.6690798235387696,
+     "n": 10
+    },
+    "ankle_at_strike": {
+     "mean": -3.5781468168305226,
+     "sd": 2.8871633972024875,
+     "n": 10
+    },
+    "ankle_peak_dorsiflexion": {
+     "mean": 17.35661803261825,
+     "sd": 1.4743081830426086,
+     "n": 10
+    },
+    "ankle_peak_plantarflexion": {
+     "mean": -37.215315209863455,
+     "sd": 2.2360835241324386,
+     "n": 10
+    }
+   },
+   "symmetry": {
+    "step_time_s": {
+     "left": 0.37910711466994235,
+     "right": 0.3762686700745546,
+     "si_pct": 0.751531794561783,
+     "n_left": 9,
+     "n_right": 11
+    },
+    "step_length_m": {
+     "left": 1.3246540353473957,
+     "right": 1.3323116973206122,
+     "si_pct": -0.5764215833921955,
+     "n_left": 9,
+     "n_right": 11
+    },
+    "contact_time_s": {
+     "left": 0.2048425418417973,
+     "right": 0.21579989808007385,
+     "si_pct": -5.209819646496798,
+     "n_left": 12,
+     "n_right": 10
+    },
+    "vertical_oscillation_m": {
+     "left": 0.08466398342839243,
+     "right": 0.08267238346702391,
+     "si_pct": 2.3803552070820975,
+     "n_left": 9,
+     "n_right": 11
+    },
+    "knee_peak_stance_deg": {
+     "left": 42.9759125584738,
+     "right": 43.71313793173916,
+     "diff_deg": -0.7372253732653604,
+     "n_left": 3,
+     "n_right": 7
+    },
+    "knee_peak_swing_deg": {
+     "left": 115.14799677220337,
+     "right": 109.84803106552327,
+     "diff_deg": 5.299965706680098,
+     "n_left": 3,
+     "n_right": 7
+    },
+    "hip_peak_flexion_deg": {
+     "left": 49.42893399964466,
+     "right": 44.61259706715909,
+     "diff_deg": 4.816336932485569,
+     "n_left": 3,
+     "n_right": 7
+    },
+    "hip_peak_extension_deg": {
+     "left": -31.12872682793112,
+     "right": -28.43121692009842,
+     "diff_deg": -2.6975099078327,
+     "n_left": 3,
+     "n_right": 7
+    },
+    "ankle_peak_plantarflexion_deg": {
+     "left": -35.45608350857491,
+     "right": -37.969271653272834,
+     "diff_deg": 2.5131881446979207,
+     "n_left": 3,
+     "n_right": 7
+    }
+   },
+   "reference": {
+    "contact_time_s": {
+     "mean": 0.2412850219348762,
+     "sd": 0.035
+    },
+    "duty_factor": {
+     "mean": 0.34504311315251346,
+     "sd": 0.04
+    },
+    "cadence_spm": {
+     "mean": 172.46734003814623,
+     "sd": 9.0
+    },
+    "step_length_m": {
+     "mean": 1.2289215710638888,
+     "sd": 0.14
+    },
+    "vertical_oscillation_m": {
+     "mean": 0.077,
+     "sd": 0.012
+    }
+   }
+  },
+  "S35": {
+   "label": "Subject 35, run/jog",
+   "subject": "35",
+   "trials": [
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26"
+   ],
+   "n_steps": 23,
+   "n_strides": 13,
+   "n_contacts": 28,
+   "speed_m_s": {
+    "mean": 3.371867801340739,
+    "sd": 0.14132287519072748,
+    "n": 10
+   },
+   "stride_speed_m_s": {
+    "mean": 3.3921192576668875,
+    "sd": 0.16547702529295405,
+    "n": 13
+   },
+   "cadence_spm": {
+    "mean": 162.1403448231561,
+    "sd": 5.828723448937767,
+    "n": 23
+   },
+   "step_time_s": {
+    "mean": 0.37050234607405697,
+    "sd": 0.013176549370242957,
+    "n": 23
+   },
+   "step_length_m": {
+    "mean": 1.2570375665652793,
+    "sd": 0.04433175111472168,
+    "n": 23
+   },
+   "stride_time_s": {
+    "mean": 0.741850450667553,
+    "sd": 0.022652553321209787,
+    "n": 13
+   },
+   "stride_length_m": {
+    "mean": 2.5136495489331905,
+    "sd": 0.07754272007813869,
+    "n": 13
+   },
+   "contact_time_s": {
+    "mean": 0.2183366011860965,
+    "sd": 0.018623095136353383,
+    "n": 28
+   },
+   "flight_time_s": {
+    "mean": 0.14944710283452856,
+    "sd": 0.013000001112153277,
+    "n": 23
+   },
+   "duty_factor": {
+    "mean": 0.2998144355406714,
+    "sd": 0.015909502069650222,
+    "n": 13
+   },
+   "toe_off_pct": {
+    "mean": 29.981443554067138,
+    "sd": 1.5909502069650219,
+    "n": 13
+   },
+   "vertical_oscillation_m": {
+    "mean": 0.09067542715022824,
+    "sd": 0.009386126264567722,
+    "n": 23
+   },
+   "cv_pct": {
+    "stride_time_s": 3.0535201941073056,
+    "stride_length_m": 3.084865991404742,
+    "step_time_s": 3.5564010619272013,
+    "step_length_m": 3.526684666700411,
+    "contact_time_s": 8.52953423071756
+   },
+   "n_cycles": {
+    "l": 9,
+    "r": 4
+   },
+   "angles_deg": {
+    "knee_at_strike": {
+     "mean": 31.76522464651848,
+     "sd": 2.836756070068742,
+     "n": 13
+    },
+    "knee_peak_stance": {
+     "mean": 50.05298376795137,
+     "sd": 3.6807985503742673,
+     "n": 13
+    },
+    "knee_peak_swing": {
+     "mean": 105.27440536248481,
+     "sd": 7.496778718916319,
+     "n": 13
+    },
+    "knee_at_toe_off": {
+     "mean": 28.09311692049961,
+     "sd": 3.100323229256486,
+     "n": 13
+    },
+    "hip_at_strike": {
+     "mean": 31.258737841672794,
+     "sd": 4.233304625674145,
+     "n": 13
+    },
+    "hip_peak_flexion": {
+     "mean": 44.05130318510881,
+     "sd": 2.08980738825262,
+     "n": 13
+    },
+    "hip_peak_extension": {
+     "mean": -17.623002625758804,
+     "sd": 2.1463764835220704,
+     "n": 13
+    },
+    "ankle_at_strike": {
+     "mean": 1.535050653248557,
+     "sd": 2.641768990130779,
+     "n": 13
+    },
+    "ankle_peak_dorsiflexion": {
+     "mean": 25.31371943040205,
+     "sd": 1.6031561409470854,
+     "n": 13
+    },
+    "ankle_peak_plantarflexion": {
+     "mean": -30.419230017225832,
+     "sd": 5.271291920593178,
+     "n": 13
+    }
+   },
+   "symmetry": {
+    "step_time_s": {
+     "left": 0.37382652415210854,
+     "right": 0.36745518283584294,
+     "si_pct": 1.7190067571353564,
+     "n_left": 11,
+     "n_right": 12
+    },
+    "step_length_m": {
+     "left": 1.249614362346399,
+     "right": 1.2638421704325864,
+     "si_pct": -1.1321308246740525,
+     "n_left": 11,
+     "n_right": 12
+    },
+    "contact_time_s": {
+     "left": 0.21467941207421865,
+     "right": 0.22398862072263495,
+     "si_pct": -4.244306834515742,
+     "n_left": 17,
+     "n_right": 11
+    },
+    "vertical_oscillation_m": {
+     "left": 0.08971984827194987,
+     "right": 0.09155137445531673,
+     "si_pct": -2.0207577968649817,
+     "n_left": 11,
+     "n_right": 12
+    },
+    "knee_peak_stance_deg": {
+     "left": 48.711196472786,
+     "right": 53.07200518207342,
+     "diff_deg": -4.360808709287419,
+     "n_left": 9,
+     "n_right": 4
+    },
+    "knee_peak_swing_deg": {
+     "left": 104.38851807551106,
+     "right": 107.26765175817576,
+     "diff_deg": -2.879133682664701,
+     "n_left": 9,
+     "n_right": 4
+    },
+    "hip_peak_flexion_deg": {
+     "left": 43.66460570265548,
+     "right": 44.921372520628765,
+     "diff_deg": -1.2567668179732863,
+     "n_left": 9,
+     "n_right": 4
+    },
+    "hip_peak_extension_deg": {
+     "left": -17.7175321177874,
+     "right": -17.410311268694482,
+     "diff_deg": -0.3072208490929178,
+     "n_left": 9,
+     "n_right": 4
+    },
+    "ankle_peak_plantarflexion_deg": {
+     "left": -33.10242291484347,
+     "right": -24.382045997586136,
+     "diff_deg": -8.720376917257337,
+     "n_left": 9,
+     "n_right": 4
+    }
+   },
+   "reference": {
+    "contact_time_s": {
+     "mean": 0.25027007333249873,
+     "sd": 0.035
+    },
+    "duty_factor": {
+     "mean": 0.35350879741732544,
+     "sd": 0.04
+    },
+    "cadence_spm": {
+     "mean": 170.87288294041784,
+     "sd": 9.0
+    },
+    "step_length_m": {
+     "mean": 1.1858140990406127,
+     "sd": 0.14
+    },
+    "vertical_oscillation_m": {
+     "mean": 0.077,
+     "sd": 0.012
+    }
+   }
+  },
+  "S16j": {
+   "label": "Subject 16, jog",
+   "subject": "16",
+   "trials": [
+    "35",
+    "36"
+   ],
+   "n_steps": 6,
+   "n_strides": 4,
+   "n_contacts": 6,
+   "speed_m_s": {
+    "mean": 2.7200729001921617,
+    "sd": 0.07492997128913886,
+    "n": 2
+   },
+   "stride_speed_m_s": {
+    "mean": 2.739166989381303,
+    "sd": 0.08679195238740761,
+    "n": 4
+   },
+   "cadence_spm": {
+    "mean": 150.416821202732,
+    "sd": 4.957441864123872,
+    "n": 6
+   },
+   "step_time_s": {
+    "mean": 0.39924721340050146,
+    "sd": 0.012955677096793164,
+    "n": 6
+   },
+   "step_length_m": {
+    "mean": 1.0832901136632038,
+    "sd": 0.05790749206301206,
+    "n": 6
+   },
+   "stride_time_s": {
+    "mean": 0.7957742057448942,
+    "sd": 0.016450654268608814,
+    "n": 4
+   },
+   "stride_length_m": {
+    "mean": 2.180414820782306,
+    "sd": 0.10302878863704784,
+    "n": 4
+   },
+   "contact_time_s": {
+    "mean": 0.24698693480232767,
+    "sd": 0.01514142219037632,
+    "n": 6
+   },
+   "flight_time_s": {
+    "mean": 0.1522602785981738,
+    "sd": 0.022806329938957263,
+    "n": 6
+   },
+   "duty_factor": {
+    "mean": 0.3060158530312703,
+    "sd": 0.019345948384547118,
+    "n": 4
+   },
+   "toe_off_pct": {
+    "mean": 30.601585303127035,
+    "sd": 1.9345948384547127,
+    "n": 4
+   },
+   "vertical_oscillation_m": {
+    "mean": 0.09265046119391711,
+    "sd": 0.008841358481237781,
+    "n": 6
+   },
+   "cv_pct": {
+    "stride_time_s": 2.0672515080091065,
+    "stride_length_m": 4.725192089828227,
+    "step_time_s": 3.245026304991836,
+    "step_length_m": 5.345520219620094,
+    "contact_time_s": 6.1304547151429425
+   },
+   "n_cycles": {
+    "l": 2,
+    "r": 2
+   },
+   "angles_deg": {
+    "knee_at_strike": {
+     "mean": 25.414503704722733,
+     "sd": 3.809906045902477,
+     "n": 4
+    },
+    "knee_peak_stance": {
+     "mean": 45.695346542586115,
+     "sd": 2.7489793301639596,
+     "n": 4
+    },
+    "knee_peak_swing": {
+     "mean": 97.20177169835924,
+     "sd": 8.755452107450765,
+     "n": 4
+    },
+    "knee_at_toe_off": {
+     "mean": 25.432072654262416,
+     "sd": 1.8864785136695452,
+     "n": 4
+    },
+    "hip_at_strike": {
+     "mean": 30.1255174632247,
+     "sd": 3.674896790159054,
+     "n": 4
+    },
+    "hip_peak_flexion": {
+     "mean": 40.135540599151334,
+     "sd": 4.8836694100768145,
+     "n": 4
+    },
+    "hip_peak_extension": {
+     "mean": -14.408664538274174,
+     "sd": 3.1093911769978693,
+     "n": 4
+    },
+    "ankle_at_strike": {
+     "mean": -5.474774256460229,
+     "sd": 1.7163577878719052,
+     "n": 4
+    },
+    "ankle_peak_dorsiflexion": {
+     "mean": 20.907122765955783,
+     "sd": 4.177148072675478,
+     "n": 4
+    },
+    "ankle_peak_plantarflexion": {
+     "mean": -28.81980115880313,
+     "sd": 4.5387237379587715,
+     "n": 4
+    }
+   },
+   "symmetry": {
+    "step_time_s": {
+     "left": 0.4067731424307352,
+     "right": 0.3917212843702676,
+     "si_pct": 3.7700596410596514,
+     "n_left": 3,
+     "n_right": 3
+    },
+    "step_length_m": {
+     "left": 1.0617739482065969,
+     "right": 1.1048062791198108,
+     "si_pct": -3.9723736393843527,
+     "n_left": 3,
+     "n_right": 3
+    },
+    "contact_time_s": {
+     "left": 0.24890228638530432,
+     "right": 0.24507158321935096,
+     "si_pct": 1.550974009624922,
+     "n_left": 3,
+     "n_right": 3
+    },
+    "vertical_oscillation_m": {
+     "left": 0.09335642844755195,
+     "right": 0.09194449394028226,
+     "si_pct": 1.5239368364443584,
+     "n_left": 3,
+     "n_right": 3
+    },
+    "knee_peak_stance_deg": {
+     "left": 47.158330206383525,
+     "right": 44.232362878788706,
+     "diff_deg": 2.925967327594819,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "knee_peak_swing_deg": {
+     "left": 95.62328877298276,
+     "right": 98.78025462373569,
+     "diff_deg": -3.1569658507529255,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "hip_peak_flexion_deg": {
+     "left": 38.80898567112662,
+     "right": 41.46209552717605,
+     "diff_deg": -2.6531098560494257,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "hip_peak_extension_deg": {
+     "left": -13.473620995030197,
+     "right": -15.34370808151815,
+     "diff_deg": 1.8700870864879526,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "ankle_peak_plantarflexion_deg": {
+     "left": -30.345041258543837,
+     "right": -27.294561059062428,
+     "diff_deg": -3.0504801994814095,
+     "n_left": 2,
+     "n_right": 2
+    }
+   },
+   "reference": {
+    "contact_time_s": {
+     "mean": 0.29086385977603213,
+     "sd": 0.035
+    },
+    "duty_factor": {
+     "mean": 0.39175612221672396,
+     "sd": 0.04
+    },
+    "cadence_spm": {
+     "mean": 163.66924569292377,
+     "sd": 9.0
+    },
+    "step_length_m": {
+     "mean": 0.991057782577418,
+     "sd": 0.14
+    },
+    "vertical_oscillation_m": {
+     "mean": 0.077,
+     "sd": 0.012
+    }
+   }
+  },
+  "S16r": {
+   "label": "Subject 16, run",
+   "subject": "16",
+   "trials": [
+    "45",
+    "46"
+   ],
+   "n_steps": 4,
+   "n_strides": 2,
+   "n_contacts": 6,
+   "speed_m_s": {
+    "mean": 4.062604325484047,
+    "sd": 0.12421957026925606,
+    "n": 2
+   },
+   "stride_speed_m_s": {
+    "mean": 4.011044837670654,
+    "sd": 0.07819845767779623,
+    "n": 2
+   },
+   "cadence_spm": {
+    "mean": 171.62343014533081,
+    "sd": 4.213552257740899,
+    "n": 4
+   },
+   "step_time_s": {
+    "mean": 0.34976396527231784,
+    "sd": 0.008763302187671252,
+    "n": 4
+   },
+   "step_length_m": {
+    "mean": 1.402652153757316,
+    "sd": 0.012415454459750133,
+    "n": 4
+   },
+   "stride_time_s": {
+    "mean": 0.6995279305446357,
+    "sd": 0.013646998130410017,
+    "n": 2
+   },
+   "stride_length_m": {
+    "mean": 2.805304307514632,
+    "sd": 3.671612955108329e-05,
+    "n": 2
+   },
+   "contact_time_s": {
+    "mean": 0.18091527231012594,
+    "sd": 0.010712491906112512,
+    "n": 6
+   },
+   "flight_time_s": {
+    "mean": 0.16964291552211463,
+    "sd": 0.0069731559032984195,
+    "n": 4
+   },
+   "duty_factor": {
+    "mean": 0.27300573428572716,
+    "sd": 0.0047766146329963136,
+    "n": 2
+   },
+   "toe_off_pct": {
+    "mean": 27.30057342857271,
+    "sd": 0.47766146329963494,
+    "n": 2
+   },
+   "vertical_oscillation_m": {
+    "mean": 0.0706340001841643,
+    "sd": 0.006521475423718627,
+    "n": 4
+   },
+   "cv_pct": {
+    "stride_time_s": 1.9508868101642192,
+    "stride_length_m": 0.0013088109355099539,
+    "step_time_s": 2.5054902899583595,
+    "step_length_m": 0.8851413678361078,
+    "contact_time_s": 5.92127561665944
+   },
+   "n_cycles": {
+    "l": 0,
+    "r": 2
+   },
+   "angles_deg": {
+    "knee_at_strike": {
+     "mean": 33.61549792683232,
+     "sd": 6.700976914579251,
+     "n": 2
+    },
+    "knee_peak_stance": {
+     "mean": 53.469642309980756,
+     "sd": 1.7752821685793045,
+     "n": 2
+    },
+    "knee_peak_swing": {
+     "mean": 106.65100486297331,
+     "sd": 1.1097462919718761,
+     "n": 2
+    },
+    "knee_at_toe_off": {
+     "mean": 26.224233782149437,
+     "sd": 5.122996527199206,
+     "n": 2
+    },
+    "hip_at_strike": {
+     "mean": 42.34151607167091,
+     "sd": 3.556379972372871,
+     "n": 2
+    },
+    "hip_peak_flexion": {
+     "mean": 47.51778795389952,
+     "sd": 3.8870307410504004,
+     "n": 2
+    },
+    "hip_peak_extension": {
+     "mean": -24.208286729881397,
+     "sd": 3.528134828515738,
+     "n": 2
+    },
+    "ankle_at_strike": {
+     "mean": -6.636279791589695,
+     "sd": 1.9768628822341456,
+     "n": 2
+    },
+    "ankle_peak_dorsiflexion": {
+     "mean": 18.36391913441676,
+     "sd": 0.01788063587507959,
+     "n": 2
+    },
+    "ankle_peak_plantarflexion": {
+     "mean": -31.81609113671509,
+     "sd": 6.011451429363203,
+     "n": 2
+    }
+   },
+   "symmetry": {
+    "step_time_s": {
+     "left": 0.354906143660038,
+     "right": 0.34462178688459766,
+     "si_pct": 2.940370591759836,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "step_length_m": {
+     "left": 1.3960659514884133,
+     "right": 1.4092383560262185,
+     "si_pct": -0.9391069983046044,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "contact_time_s": {
+     "left": 0.1692343699432099,
+     "right": 0.18675572349358396,
+     "si_pct": -9.843730976454822,
+     "n_left": 2,
+     "n_right": 4
+    },
+    "vertical_oscillation_m": {
+     "left": 0.07453291220545444,
+     "right": 0.06673508816287416,
+     "si_pct": 11.039759920504268,
+     "n_left": 2,
+     "n_right": 2
+    }
+   },
+   "reference": {
+    "contact_time_s": {
+     "mean": 0.20725100260885354,
+     "sd": 0.035
+    },
+    "duty_factor": {
+     "mean": 0.31297637818059615,
+     "sd": 0.04
+    },
+    "cadence_spm": {
+     "mean": 178.50690300524968,
+     "sd": 9.0
+    },
+    "step_length_m": {
+     "mean": 1.3922061724546333,
+     "sd": 0.14
+    },
+    "vertical_oscillation_m": {
+     "mean": 0.077,
+     "sd": 0.012
+    }
+   }
+  }
+ },
+ "trials": [
+  {
+   "group": "S09",
+   "trial": "09_01",
+   "speed_m_s": 3.5617410482810588,
+   "cadence_spm": 159.48624314939832,
+   "step_length_m": 1.345391376093868,
+   "contact_time_s": 0.20066599284042716,
+   "vertical_oscillation_m": 0.08231633595494475,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_02",
+   "speed_m_s": 3.53330761440785,
+   "cadence_spm": 158.81477519059476,
+   "step_length_m": 1.3304166586614588,
+   "contact_time_s": 0.2192068918985639,
+   "vertical_oscillation_m": 0.08241571614998894,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_03",
+   "speed_m_s": 3.494395091513035,
+   "cadence_spm": 157.90770858599467,
+   "step_length_m": 1.3085159316805035,
+   "contact_time_s": 0.21621696846645108,
+   "vertical_oscillation_m": 0.08261721553316037,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_04",
+   "speed_m_s": 3.5962897234216604,
+   "cadence_spm": 162.30583466923002,
+   "step_length_m": 1.3357986010672378,
+   "contact_time_s": 0.2066436909434873,
+   "vertical_oscillation_m": 0.07697770995358688,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_05",
+   "speed_m_s": 3.4698706875529686,
+   "cadence_spm": 158.96103591406774,
+   "step_length_m": 1.3194527760312083,
+   "contact_time_s": 0.21425057221374755,
+   "vertical_oscillation_m": 0.07831025833027916,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_06",
+   "speed_m_s": 3.635054473846683,
+   "cadence_spm": 163.2027850483126,
+   "step_length_m": 1.3315353637861227,
+   "contact_time_s": 0.1924170112893136,
+   "vertical_oscillation_m": 0.08462172407318264,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_07",
+   "speed_m_s": 3.430510066279179,
+   "cadence_spm": 159.7924325995508,
+   "step_length_m": 1.2894074681990615,
+   "contact_time_s": 0.21480267953880405,
+   "vertical_oscillation_m": 0.08098124052775463,
+   "n_contacts": 3,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_08",
+   "speed_m_s": 3.458169495998053,
+   "cadence_spm": 160.99973154662783,
+   "step_length_m": 1.2961497918394413,
+   "contact_time_s": 0.21532025942133565,
+   "vertical_oscillation_m": 0.07803788686161373,
+   "n_contacts": 3,
+   "n_steps": 1,
+   "n_strides": 0
+  },
+  {
+   "group": "S09",
+   "trial": "09_09",
+   "speed_m_s": 3.4856094497318186,
+   "cadence_spm": 158.0195856674996,
+   "step_length_m": 1.3180086050868707,
+   "contact_time_s": 0.20698436527926173,
+   "vertical_oscillation_m": 0.08814750986188369,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S09",
+   "trial": "09_11",
+   "speed_m_s": 3.496416842404399,
+   "cadence_spm": 153.7942400076807,
+   "step_length_m": 1.3747038785337313,
+   "contact_time_s": 0.20942997986023928,
+   "vertical_oscillation_m": 0.09351958712053969,
+   "n_contacts": 4,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S35",
+   "trial": "35_17",
+   "speed_m_s": 3.179413093741415,
+   "cadence_spm": 159.46440151097164,
+   "step_length_m": 1.1896981829036724,
+   "contact_time_s": 0.23183490140071297,
+   "vertical_oscillation_m": 0.08848741350059386,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_18",
+   "speed_m_s": 3.1436611763543945,
+   "cadence_spm": 153.2858458613282,
+   "step_length_m": 1.2216935722231765,
+   "contact_time_s": 0.25593322792853596,
+   "vertical_oscillation_m": 0.09781664507338428,
+   "n_contacts": 5,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S35",
+   "trial": "35_19",
+   "speed_m_s": 3.348156075400656,
+   "cadence_spm": 160.05235871044115,
+   "step_length_m": 1.2513816369821904,
+   "contact_time_s": 0.21527777848651905,
+   "vertical_oscillation_m": 0.09509066313344255,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_20",
+   "speed_m_s": 3.413194979677372,
+   "cadence_spm": 160.88248709368744,
+   "step_length_m": 1.270671037262081,
+   "contact_time_s": 0.2136454509163773,
+   "vertical_oscillation_m": 0.09786623998703409,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_21",
+   "speed_m_s": 3.565253037128457,
+   "cadence_spm": 168.27281467395457,
+   "step_length_m": 1.276721160022304,
+   "contact_time_s": 0.2072186257399968,
+   "vertical_oscillation_m": 0.07713735042658076,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_22",
+   "speed_m_s": 3.2928057167797795,
+   "cadence_spm": 163.39703391374445,
+   "step_length_m": 1.2821754425172438,
+   "contact_time_s": 0.20813804140094305,
+   "vertical_oscillation_m": 0.09382452950841798,
+   "n_contacts": 4,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S35",
+   "trial": "35_23",
+   "speed_m_s": 3.4011736379185558,
+   "cadence_spm": 165.70171045015877,
+   "step_length_m": 1.2407257076931524,
+   "contact_time_s": 0.2120770311945824,
+   "vertical_oscillation_m": 0.08290704107028024,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_24",
+   "speed_m_s": 3.50994620020031,
+   "cadence_spm": 159.07983696708743,
+   "step_length_m": 1.3347198557023088,
+   "contact_time_s": 0.2209435633495562,
+   "vertical_oscillation_m": 0.09397412365709035,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S35",
+   "trial": "35_25",
+   "speed_m_s": 3.339189627790606,
+   "cadence_spm": 166.8844433574571,
+   "step_length_m": 1.2339910706485244,
+   "contact_time_s": 0.21753525880586846,
+   "vertical_oscillation_m": 0.08851924109861094,
+   "n_contacts": 5,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S35",
+   "trial": "35_26",
+   "speed_m_s": 3.5258844684158444,
+   "cadence_spm": 165.0035888871994,
+   "step_length_m": 1.285224306851585,
+   "contact_time_s": 0.19327837944549048,
+   "vertical_oscillation_m": 0.08706395693198304,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S16j",
+   "trial": "16_35",
+   "speed_m_s": 2.7730563910048254,
+   "cadence_spm": 149.18306318850446,
+   "step_length_m": 1.129098967286917,
+   "contact_time_s": 0.24082966349161458,
+   "vertical_oscillation_m": 0.09401923023774306,
+   "n_contacts": 4,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S16j",
+   "trial": "16_36",
+   "speed_m_s": 2.6670894093794986,
+   "cadence_spm": 151.39892644758623,
+   "step_length_m": 1.0374812600394907,
+   "contact_time_s": 0.2531442061130407,
+   "vertical_oscillation_m": 0.09128169215009115,
+   "n_contacts": 5,
+   "n_steps": 3,
+   "n_strides": 2
+  },
+  {
+   "group": "S16r",
+   "trial": "16_45",
+   "speed_m_s": 3.9747678249905776,
+   "cadence_spm": 169.21003080339543,
+   "step_length_m": 1.4026651348694081,
+   "contact_time_s": 0.18463510432489103,
+   "vertical_oscillation_m": 0.06750357123580653,
+   "n_contacts": 3,
+   "n_steps": 2,
+   "n_strides": 1
+  },
+  {
+   "group": "S16r",
+   "trial": "16_46",
+   "speed_m_s": 4.150440825977517,
+   "cadence_spm": 173.94378725517626,
+   "step_length_m": 1.4026391726452236,
+   "contact_time_s": 0.1771954402953609,
+   "vertical_oscillation_m": 0.07376442913252207,
+   "n_contacts": 4,
+   "n_steps": 2,
+   "n_strides": 1
+  }
+ ],
+ "sensitivity_contact_speed": {
+  "0.6": {
+   "S09": {
+    "contact_time_s": 0.15837385887793828,
+    "duty_factor": 0.21854471498625477,
+    "cadence_spm": 159.34199649478677,
+    "step_length_m": 1.3292414964556154,
+    "n_steps": 20
+   },
+   "S35": {
+    "contact_time_s": 0.1545961729487405,
+    "duty_factor": 0.21230008110224718,
+    "cadence_spm": 162.20845850256063,
+    "step_length_m": 1.2573530915863693,
+    "n_steps": 23
+   },
+   "S16j": {
+    "contact_time_s": 0.19827292954166395,
+    "duty_factor": 0.2567830497684996,
+    "cadence_spm": 150.54044795083425,
+    "step_length_m": 1.0834498859096495,
+    "n_steps": 6
+   },
+   "S16r": {
+    "contact_time_s": 0.1266425823432119,
+    "duty_factor": 0.2056775576242178,
+    "cadence_spm": 171.3286649241009,
+    "step_length_m": 1.4038692273653655,
+    "n_steps": 4
+   }
+  },
+  "0.8": {
+   "S09": {
+    "contact_time_s": 0.18937218124181768,
+    "duty_factor": 0.25672807765550054,
+    "cadence_spm": 159.11714485321983,
+    "step_length_m": 1.3291318270070795,
+    "n_steps": 20
+   },
+   "S35": {
+    "contact_time_s": 0.19504966071351001,
+    "duty_factor": 0.26968391571950234,
+    "cadence_spm": 162.1723652653362,
+    "step_length_m": 1.2573461354064341,
+    "n_steps": 23
+   },
+   "S16j": {
+    "contact_time_s": 0.23244793544581122,
+    "duty_factor": 0.2925165217321109,
+    "cadence_spm": 150.4976504947525,
+    "step_length_m": 1.0832044679109192,
+    "n_steps": 6
+   },
+   "S16r": {
+    "contact_time_s": 0.16274185444807213,
+    "duty_factor": 0.25376475522906833,
+    "cadence_spm": 171.4443671578492,
+    "step_length_m": 1.4026680689839077,
+    "n_steps": 4
+   }
+  },
+  "1.0": {
+   "S09": {
+    "contact_time_s": 0.2098231583137412,
+    "duty_factor": 0.28117934386428967,
+    "cadence_spm": 158.99093297806004,
+    "step_length_m": 1.328865749432665,
+    "n_steps": 20
+   },
+   "S35": {
+    "contact_time_s": 0.2183366011860965,
+    "duty_factor": 0.2998144355406714,
+    "cadence_spm": 162.1403448231561,
+    "step_length_m": 1.2570375665652793,
+    "n_steps": 23
+   },
+   "S16j": {
+    "contact_time_s": 0.24698693480232767,
+    "duty_factor": 0.3060158530312703,
+    "cadence_spm": 150.416821202732,
+    "step_length_m": 1.0832901136632038,
+    "n_steps": 6
+   },
+   "S16r": {
+    "contact_time_s": 0.18091527231012594,
+    "duty_factor": 0.27300573428572716,
+    "cadence_spm": 171.62343014533081,
+    "step_length_m": 1.402652153757316,
+    "n_steps": 4
+   }
+  },
+  "1.2": {
+   "S09": {
+    "contact_time_s": 0.22267592942946976,
+    "duty_factor": 0.2942568918788947,
+    "cadence_spm": 158.9468704437774,
+    "step_length_m": 1.3289147998709931,
+    "n_steps": 20
+   },
+   "S35": {
+    "contact_time_s": 0.22770601057468115,
+    "duty_factor": 0.3078937657721802,
+    "cadence_spm": 162.14624478901834,
+    "step_length_m": 1.2570228664279064,
+    "n_steps": 23
+   },
+   "S16j": {
+    "contact_time_s": 0.25896021172753336,
+    "duty_factor": 0.31959690206829383,
+    "cadence_spm": 150.32917329971463,
+    "step_length_m": 1.083190368006439,
+    "n_steps": 6
+   },
+   "S16r": {
+    "contact_time_s": 0.19375955368457046,
+    "duty_factor": 0.2874085054916116,
+    "cadence_spm": 171.75805247090932,
+    "step_length_m": 1.4024470252157477,
+    "n_steps": 4
+   }
+  },
+  "1.4": {
+   "S09": {
+    "contact_time_s": 0.23065513102523508,
+    "duty_factor": 0.3027077546457112,
+    "cadence_spm": 158.95152438982447,
+    "step_length_m": 1.328582983579629,
+    "n_steps": 20
+   },
+   "S35": {
+    "contact_time_s": 0.2340833319468281,
+    "duty_factor": 0.3137861616136529,
+    "cadence_spm": 162.17516668396948,
+    "step_length_m": 1.2571804326604636,
+    "n_steps": 23
+   },
+   "S16j": {
+    "contact_time_s": 0.2673651995884589,
+    "duty_factor": 0.3314427470412711,
+    "cadence_spm": 150.16599992453203,
+    "step_length_m": 1.083222019833823,
+    "n_steps": 6
+   },
+   "S16r": {
+    "contact_time_s": 0.20075687299057166,
+    "duty_factor": 0.29286341413655714,
+    "cadence_spm": 171.96324572487043,
+    "step_length_m": 1.402652153757316,
+    "n_steps": 4
+   }
+  }
+ },
+ "literature": {
+  "cadence_spm": "172.6 +- 8.8 steps/min at a preferred 2.9 +- 0.5 m/s, 45 recreational runners (Heiderscheit et al. 2011)",
+  "stride": "over 3.15-4.12 m/s, stride frequency rises only 4 % while stride length rises 28 % (Cavanagh & Kram 1989)",
+  "toe_off_pct": "toe-off at 39 % of the cycle in running, 36 % in sprinting, 22 % in elite sprinters (Novacheck 1998)",
+  "knee": "running: about 45 deg peak stance flexion, extends to about 25 deg in propulsion, about 90 deg peak swing flexion; sprinting 105 deg (Novacheck 1998)"
+ },
+ "demo_trial": "35_17"
+}

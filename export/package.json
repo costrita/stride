@@ -1,0 +1,8 @@
+{
+  "name": "stride-export",
+  "private": true,
+  "type": "module",
+  "description": "Plain TypeScript loader and gait helpers for the exported run (no dependencies).",
+  "engines": { "node": ">=23.6" },
+  "scripts": { "test": "node --test stride-run.test.ts" }
+}

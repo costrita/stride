@@ -1,0 +1,10 @@
+{
+  "name": "stride-web",
+  "private": true,
+  "type": "module",
+  "description": "Standalone demo: scroll-driven chronophotography and an optional on-device camera mode. No runtime dependencies.",
+  "scripts": {
+    "build": "rm -rf dist && bun build src/main.ts --outdir dist --splitting --minify --target browser --format esm --entry-naming [name].js --chunk-naming [name]-[hash].js",
+    "serve": "python3 -m http.server 4340 --bind 127.0.0.1"
+  }
+}

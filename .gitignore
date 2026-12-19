@@ -1,0 +1,16 @@
+# CMU motion capture, downloaded by `make data` (about 3.4 MB); not redistributed here
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Node / Bun
+node_modules/

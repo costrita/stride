@@ -25,6 +25,7 @@ The science behind it: [Gait analysis](https://en.wikipedia.org/wiki/Gait_analys
 The problem: [below](#the-problem).
 The solution: [`stride/`](stride/) (parser, kinematics, gait events, metrics, figures, export) and [`web/`](web/) (the demo).
 The graphs associated with the solution: [`graphs/`](graphs/).
+Language-neutral SVGs of the same figures, for translation: `make plots-svg` writes [`graphs/svg/`](graphs/svg/), text kept as `<text>` keyed in `data-i18n`, keys and English text in [`graphs/svg/texts.json`](graphs/svg/texts.json).
 The report: [`docs/report.pdf`](docs/report.pdf) ([Markdown version](docs/report.md)).
 
 ## The problem

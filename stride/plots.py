@@ -1,11 +1,16 @@
 """Draw every figure into graphs/ as PNG and PDF (python -m stride.plots).
 
 Monochrome: groups are told apart by line style, marker and grey level, never by colour.
+
+python -m stride.plots --svg-neutral writes language-neutral SVGs to graphs/svg/ instead, with every
+text keyed for translation and the chronophotography caption left out (see stride/svg_neutral.py);
+the PNG and PDF are left alone.
 """
 
 from __future__ import annotations
 
 import json
+import sys
 
 import matplotlib
 
@@ -43,7 +48,18 @@ STYLE = {
 JOINT_LABEL = {"hip": "Hip flexion (+) / extension (−)", "knee": "Knee flexion", "ankle": "Ankle dorsiflexion (+) / plantarflexion (−)"}
 
 
+SVG = None  # an svg_neutral.Exporter in --svg-neutral mode
+
+# --svg-neutral: the site image each figure replaces, and its size in bytes (the SVG's gzip budget)
+SITE = {g: (f"src/assets/docs/stride/{g.replace('_', '-')}.webp", b) for g, b in (
+    ("chronophotography", 53016), ("gait_diagram", 37470), ("joint_angles", 73278), ("sensitivity", 56872),
+    ("speed_relations", 37596), ("variability", 42218), ("vertical_oscillation", 42182))}
+
+
 def save(fig, name):
+    if SVG is not None:
+        SVG.save(fig, name)
+        return
     C.GRAPHS_DIR.mkdir(exist_ok=True)
     fig.savefig(C.GRAPHS_DIR / f"{name}.png", dpi=200)
     fig.savefig(C.GRAPHS_DIR / f"{name}.pdf", metadata={"CreationDate": None})  # reproducible bytes
@@ -174,7 +190,7 @@ def chronophotography():
     ax.set_ylim(*ylim)
     ax.axis("off")
     ax.text(xlim[0] + 0.05, -0.2, f"CMU trial {'_'.join(C.DEMO_TRIAL)}, one pose every 100 ms; ticks on the ground line mark foot strikes; "
-             "far-side limbs dimmer", color="0.7", fontsize=8, va="bottom")
+             "far-side limbs dimmer", color="0.7", fontsize=8, va="bottom", gid="caption")  # not in the SVG export
     ax.set_aspect("equal")
     save(fig, "chronophotography")
 
@@ -255,8 +271,19 @@ def main():
     variability(metrics, curves)
     speed_relations(metrics)
     sensitivity(metrics)
-    print("wrote graphs/*.png, graphs/*.pdf")
+    if SVG is None:
+        print("wrote graphs/*.png, graphs/*.pdf")
+
+
+def main_svg():
+    global SVG
+    from .svg_neutral import Exporter
+
+    # the chronophotography is drawn white on black already: the site shows it without the negative
+    SVG = Exporter("stride", C.GRAPHS_DIR / "svg", SITE, negate_except=("chronophotography",))
+    main()
+    SVG.finish("stride")
 
 
 if __name__ == "__main__":
-    main()
+    main_svg() if "--svg-neutral" in sys.argv[1:] else main()

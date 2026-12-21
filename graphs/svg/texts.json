@@ -1,0 +1,630 @@
+{
+ "project": "stride",
+ "generated_by": "make plots-svg",
+ "conventions": {
+  "keys": "data-i18n on each <text>; the same key on every line of a multi-line text, with data-line",
+  "line_breaks": "\\n in a text is a line break; keep the number of lines",
+  "scripts": "^{...} superscript, _{...} subscript (rendered as <tspan>s)",
+  "numbers": "number-only texts have data-num: integer, decimal (separator '.') or power (10⁻⁴)",
+  "colours": "site negative of the PNG: 0.039 + 0.961 (1 - grey) on #0a0a0a",
+  "font": "var(--font-sans,'Inter Variable',Inter,system-ui,sans-serif)",
+  "budget": "budget_bytes is the size of the site image it replaces; gzip_bytes must not exceed it"
+ },
+ "figures": {
+  "joint_angles": {
+   "file": "joint_angles.svg",
+   "replaces": "src/assets/docs/stride/joint-angles.webp",
+   "budget_bytes": 73278,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 43265,
+   "gzip_bytes": 8561,
+   "texts": {
+    "stride.joint_angles.a0.xlabel": "gait cycle (%), foot strike to foot strike",
+    "stride.joint_angles.a0.ylabel": "angle (deg)",
+    "stride.joint_angles.a0.title": "Hip flexion (+) / extension (−)",
+    "stride.joint_angles.a1.xlabel": "gait cycle (%), foot strike to foot strike",
+    "stride.joint_angles.a1.text.0": "stance",
+    "stride.joint_angles.a1.text.1": "swing",
+    "stride.joint_angles.a1.title": "Knee flexion",
+    "stride.joint_angles.a2.xlabel": "gait cycle (%), foot strike to foot strike",
+    "stride.joint_angles.a2.title": "Ankle dorsiflexion (+) / plantarflexion (−)",
+    "stride.joint_angles.legend0.0": "Subject 09, run (n = 10)",
+    "stride.joint_angles.legend0.1": "Subject 35, run/jog (n = 13)",
+    "stride.joint_angles.legend0.2": "Subject 16, jog (n = 4)",
+    "stride.joint_angles.legend0.3": "Subject 16, run (n = 2)"
+   },
+   "numbers": [
+    {
+     "text": "0",
+     "format": "integer"
+    },
+    {
+     "text": "20",
+     "format": "integer"
+    },
+    {
+     "text": "40",
+     "format": "integer"
+    },
+    {
+     "text": "60",
+     "format": "integer"
+    },
+    {
+     "text": "80",
+     "format": "integer"
+    },
+    {
+     "text": "100",
+     "format": "integer"
+    },
+    {
+     "text": "−20",
+     "format": "integer"
+    },
+    {
+     "text": "120",
+     "format": "integer"
+    },
+    {
+     "text": "−40",
+     "format": "integer"
+    },
+    {
+     "text": "−30",
+     "format": "integer"
+    },
+    {
+     "text": "−10",
+     "format": "integer"
+    },
+    {
+     "text": "10",
+     "format": "integer"
+    }
+   ]
+  },
+  "gait_diagram": {
+   "file": "gait_diagram.svg",
+   "replaces": "src/assets/docs/stride/gait-diagram.webp",
+   "budget_bytes": 37470,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 34202,
+   "gzip_bytes": 3090,
+   "texts": {
+    "stride.gait_diagram.a0.xlabel": "time (s)",
+    "stride.gait_diagram.a0.ytick.0": "09_11",
+    "stride.gait_diagram.a0.ytick.1": "09_09",
+    "stride.gait_diagram.a0.ytick.2": "09_08",
+    "stride.gait_diagram.a0.ytick.3": "09_07",
+    "stride.gait_diagram.a0.ytick.4": "09_06",
+    "stride.gait_diagram.a0.ytick.5": "09_05",
+    "stride.gait_diagram.a0.ytick.6": "09_04",
+    "stride.gait_diagram.a0.ytick.7": "09_03",
+    "stride.gait_diagram.a0.ytick.8": "09_02",
+    "stride.gait_diagram.a0.ytick.9": "09_01",
+    "stride.gait_diagram.a0.title": "Subject 09, run",
+    "stride.gait_diagram.a1.xlabel": "time (s)",
+    "stride.gait_diagram.a1.ytick.0": "35_26",
+    "stride.gait_diagram.a1.ytick.1": "35_25",
+    "stride.gait_diagram.a1.ytick.2": "35_24",
+    "stride.gait_diagram.a1.ytick.3": "35_23",
+    "stride.gait_diagram.a1.ytick.4": "35_22",
+    "stride.gait_diagram.a1.ytick.5": "35_21",
+    "stride.gait_diagram.a1.ytick.6": "35_20",
+    "stride.gait_diagram.a1.ytick.7": "35_19",
+    "stride.gait_diagram.a1.ytick.8": "35_18",
+    "stride.gait_diagram.a1.ytick.9": "35_17",
+    "stride.gait_diagram.a1.title": "Subject 35, run/jog",
+    "stride.gait_diagram.legend0.0": "left foot on the ground",
+    "stride.gait_diagram.legend0.1": "right foot on the ground",
+    "stride.gait_diagram.legend0.2": "foot strike"
+   },
+   "numbers": [
+    {
+     "text": "0.0",
+     "format": "decimal"
+    },
+    {
+     "text": "0.2",
+     "format": "decimal"
+    },
+    {
+     "text": "0.4",
+     "format": "decimal"
+    },
+    {
+     "text": "0.6",
+     "format": "decimal"
+    },
+    {
+     "text": "0.8",
+     "format": "decimal"
+    },
+    {
+     "text": "1.0",
+     "format": "decimal"
+    },
+    {
+     "text": "1.2",
+     "format": "decimal"
+    },
+    {
+     "text": "1.4",
+     "format": "decimal"
+    }
+   ]
+  },
+  "vertical_oscillation": {
+   "file": "vertical_oscillation.svg",
+   "replaces": "src/assets/docs/stride/vertical-oscillation.webp",
+   "budget_bytes": 42182,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 23668,
+   "gzip_bytes": 2992,
+   "texts": {
+    "stride.vertical_oscillation.a0.xlabel": "time (s)",
+    "stride.vertical_oscillation.a0.ylabel": "pelvis height (cm)",
+    "stride.vertical_oscillation.a0.text.0": "R",
+    "stride.vertical_oscillation.a0.text.1": "L",
+    "stride.vertical_oscillation.a0.text.2": "R",
+    "stride.vertical_oscillation.a0.text.3": "L",
+    "stride.vertical_oscillation.a0.title": "Trial 35_17: pelvis height, shaded while a foot is on the ground",
+    "stride.vertical_oscillation.a1.xtick.0": "S09\nrun",
+    "stride.vertical_oscillation.a1.xtick.1": "S35\nrun/jog",
+    "stride.vertical_oscillation.a1.xtick.2": "S16\njog",
+    "stride.vertical_oscillation.a1.xtick.3": "S16\nrun",
+    "stride.vertical_oscillation.a1.ylabel": "vertical oscillation per step (cm)",
+    "stride.vertical_oscillation.a1.title": "band: recreational runners, centre of mass\n(Malisoux et al. 2023, mean ± 1 SD)"
+   },
+   "numbers": [
+    {
+     "text": "0.0",
+     "format": "decimal"
+    },
+    {
+     "text": "0.2",
+     "format": "decimal"
+    },
+    {
+     "text": "0.4",
+     "format": "decimal"
+    },
+    {
+     "text": "0.6",
+     "format": "decimal"
+    },
+    {
+     "text": "0.8",
+     "format": "decimal"
+    },
+    {
+     "text": "1.0",
+     "format": "decimal"
+    },
+    {
+     "text": "1.2",
+     "format": "decimal"
+    },
+    {
+     "text": "1.4",
+     "format": "decimal"
+    },
+    {
+     "text": "94",
+     "format": "integer"
+    },
+    {
+     "text": "96",
+     "format": "integer"
+    },
+    {
+     "text": "98",
+     "format": "integer"
+    },
+    {
+     "text": "100",
+     "format": "integer"
+    },
+    {
+     "text": "102",
+     "format": "integer"
+    },
+    {
+     "text": "104",
+     "format": "integer"
+    },
+    {
+     "text": "106",
+     "format": "integer"
+    },
+    {
+     "text": "6",
+     "format": "integer"
+    },
+    {
+     "text": "7",
+     "format": "integer"
+    },
+    {
+     "text": "8",
+     "format": "integer"
+    },
+    {
+     "text": "9",
+     "format": "integer"
+    },
+    {
+     "text": "10",
+     "format": "integer"
+    },
+    {
+     "text": "11",
+     "format": "integer"
+    }
+   ]
+  },
+  "chronophotography": {
+   "file": "chronophotography.svg",
+   "replaces": "src/assets/docs/stride/chronophotography.webp",
+   "budget_bytes": 53016,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 50855,
+   "gzip_bytes": 4729,
+   "texts": {},
+   "numbers": []
+  },
+  "variability": {
+   "file": "variability.svg",
+   "replaces": "src/assets/docs/stride/variability.webp",
+   "budget_bytes": 42218,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 36878,
+   "gzip_bytes": 3621,
+   "texts": {
+    "stride.variability.a0.xtick.0": "S09\nrun",
+    "stride.variability.a0.xtick.1": "S35\nrun/jog",
+    "stride.variability.a0.xtick.2": "S16\njog",
+    "stride.variability.a0.xtick.3": "S16\nrun",
+    "stride.variability.a0.ylabel": "stride time (ms)",
+    "stride.variability.a0.text.0": "CV 2.1%",
+    "stride.variability.a0.text.1": "CV 3.1%",
+    "stride.variability.a0.text.2": "CV 2.1%",
+    "stride.variability.a0.text.3": "CV 2.0%",
+    "stride.variability.a1.xtick.0": "S09\nrun",
+    "stride.variability.a1.xtick.1": "S35\nrun/jog",
+    "stride.variability.a1.xtick.2": "S16\njog",
+    "stride.variability.a1.xtick.3": "S16\nrun",
+    "stride.variability.a1.ylabel": "stride length (m)",
+    "stride.variability.a1.text.0": "CV 2.1%",
+    "stride.variability.a1.text.1": "CV 3.1%",
+    "stride.variability.a1.text.2": "CV 4.7%",
+    "stride.variability.a1.text.3": "CV 0.0%",
+    "stride.variability.a2.xtick.0": "S09\nrun",
+    "stride.variability.a2.xtick.1": "S35\nrun/jog",
+    "stride.variability.a2.xtick.2": "S16\njog",
+    "stride.variability.a2.xtick.3": "S16\nrun",
+    "stride.variability.a2.ylabel": "ground contact time (ms)",
+    "stride.variability.a2.text.0": "CV 4.9%",
+    "stride.variability.a2.text.1": "CV 8.5%",
+    "stride.variability.a2.text.2": "CV 6.1%",
+    "stride.variability.a2.text.3": "CV 5.9%"
+   },
+   "numbers": [
+    {
+     "text": "680",
+     "format": "integer"
+    },
+    {
+     "text": "700",
+     "format": "integer"
+    },
+    {
+     "text": "720",
+     "format": "integer"
+    },
+    {
+     "text": "740",
+     "format": "integer"
+    },
+    {
+     "text": "760",
+     "format": "integer"
+    },
+    {
+     "text": "780",
+     "format": "integer"
+    },
+    {
+     "text": "800",
+     "format": "integer"
+    },
+    {
+     "text": "2.1",
+     "format": "decimal"
+    },
+    {
+     "text": "2.2",
+     "format": "decimal"
+    },
+    {
+     "text": "2.3",
+     "format": "decimal"
+    },
+    {
+     "text": "2.4",
+     "format": "decimal"
+    },
+    {
+     "text": "2.5",
+     "format": "decimal"
+    },
+    {
+     "text": "2.6",
+     "format": "decimal"
+    },
+    {
+     "text": "2.7",
+     "format": "decimal"
+    },
+    {
+     "text": "2.8",
+     "format": "decimal"
+    },
+    {
+     "text": "180",
+     "format": "integer"
+    },
+    {
+     "text": "200",
+     "format": "integer"
+    },
+    {
+     "text": "220",
+     "format": "integer"
+    },
+    {
+     "text": "240",
+     "format": "integer"
+    },
+    {
+     "text": "260",
+     "format": "integer"
+    }
+   ]
+  },
+  "speed_relations": {
+   "file": "speed_relations.svg",
+   "replaces": "src/assets/docs/stride/speed-relations.webp",
+   "budget_bytes": 37596,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 23646,
+   "gzip_bytes": 2568,
+   "texts": {
+    "stride.speed_relations.a0.xlabel": "speed (m/s)",
+    "stride.speed_relations.a0.ylabel": "cadence (steps/min)",
+    "stride.speed_relations.a1.xlabel": "speed (m/s)",
+    "stride.speed_relations.a1.ylabel": "step length (m)",
+    "stride.speed_relations.legend0.0": "Subject 09, run",
+    "stride.speed_relations.legend0.1": "Subject 35, run/jog",
+    "stride.speed_relations.legend0.2": "Subject 16, jog",
+    "stride.speed_relations.legend0.3": "Subject 16, run",
+    "stride.speed_relations.legend0.4": "recreational runners, mean ± 1 SD\n(Malisoux et al. 2023)"
+   },
+   "numbers": [
+    {
+     "text": "2.50",
+     "format": "decimal"
+    },
+    {
+     "text": "2.75",
+     "format": "decimal"
+    },
+    {
+     "text": "3.00",
+     "format": "decimal"
+    },
+    {
+     "text": "3.25",
+     "format": "decimal"
+    },
+    {
+     "text": "3.50",
+     "format": "decimal"
+    },
+    {
+     "text": "3.75",
+     "format": "decimal"
+    },
+    {
+     "text": "4.00",
+     "format": "decimal"
+    },
+    {
+     "text": "4.25",
+     "format": "decimal"
+    },
+    {
+     "text": "150",
+     "format": "integer"
+    },
+    {
+     "text": "160",
+     "format": "integer"
+    },
+    {
+     "text": "170",
+     "format": "integer"
+    },
+    {
+     "text": "180",
+     "format": "integer"
+    },
+    {
+     "text": "190",
+     "format": "integer"
+    },
+    {
+     "text": "0.8",
+     "format": "decimal"
+    },
+    {
+     "text": "0.9",
+     "format": "decimal"
+    },
+    {
+     "text": "1.0",
+     "format": "decimal"
+    },
+    {
+     "text": "1.1",
+     "format": "decimal"
+    },
+    {
+     "text": "1.2",
+     "format": "decimal"
+    },
+    {
+     "text": "1.3",
+     "format": "decimal"
+    },
+    {
+     "text": "1.4",
+     "format": "decimal"
+    },
+    {
+     "text": "1.5",
+     "format": "decimal"
+    },
+    {
+     "text": "1.6",
+     "format": "decimal"
+    }
+   ]
+  },
+  "sensitivity": {
+   "file": "sensitivity.svg",
+   "replaces": "src/assets/docs/stride/sensitivity.webp",
+   "budget_bytes": 56872,
+   "fallback": false,
+   "dense_lines": "vector",
+   "raster_layers": 0,
+   "bytes": 25622,
+   "gzip_bytes": 2717,
+   "texts": {
+    "stride.sensitivity.a0.xlabel": "contact-speed threshold (m/s)",
+    "stride.sensitivity.a0.ylabel": "mean contact time (ms)",
+    "stride.sensitivity.a1.xlabel": "contact-speed threshold (m/s)",
+    "stride.sensitivity.a1.ylabel": "duty factor (%)",
+    "stride.sensitivity.a2.xlabel": "contact-speed threshold (m/s)",
+    "stride.sensitivity.a2.ylabel": "cadence (steps/min)",
+    "stride.sensitivity.legend0.0": "Subject 09, run",
+    "stride.sensitivity.legend0.1": "Subject 35, run/jog",
+    "stride.sensitivity.legend0.2": "Subject 16, jog",
+    "stride.sensitivity.legend0.3": "Subject 16, run"
+   },
+   "numbers": [
+    {
+     "text": "0.6",
+     "format": "decimal"
+    },
+    {
+     "text": "0.8",
+     "format": "decimal"
+    },
+    {
+     "text": "1.0",
+     "format": "decimal"
+    },
+    {
+     "text": "1.2",
+     "format": "decimal"
+    },
+    {
+     "text": "1.4",
+     "format": "decimal"
+    },
+    {
+     "text": "125",
+     "format": "integer"
+    },
+    {
+     "text": "150",
+     "format": "integer"
+    },
+    {
+     "text": "175",
+     "format": "integer"
+    },
+    {
+     "text": "200",
+     "format": "integer"
+    },
+    {
+     "text": "225",
+     "format": "integer"
+    },
+    {
+     "text": "250",
+     "format": "integer"
+    },
+    {
+     "text": "20",
+     "format": "integer"
+    },
+    {
+     "text": "22",
+     "format": "integer"
+    },
+    {
+     "text": "24",
+     "format": "integer"
+    },
+    {
+     "text": "26",
+     "format": "integer"
+    },
+    {
+     "text": "28",
+     "format": "integer"
+    },
+    {
+     "text": "30",
+     "format": "integer"
+    },
+    {
+     "text": "32",
+     "format": "integer"
+    },
+    {
+     "text": "140",
+     "format": "integer"
+    },
+    {
+     "text": "160",
+     "format": "integer"
+    },
+    {
+     "text": "170",
+     "format": "integer"
+    },
+    {
+     "text": "180",
+     "format": "integer"
+    }
+   ]
+  }
+ }
+}

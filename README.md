@@ -175,8 +175,10 @@ was created with funding from NSF EIA-0196217. Its terms (home page and FAQ, che
 CMU asks that publications include: "The data used in this project was obtained from mocap.cs.cmu.edu.
 The database was created with funding from NSF EIA-0196217." The raw ASF/AMC files are not committed.
 `make data` downloads the 27 files used and checks their SHA-256 ([`stride/config.py`](stride/config.py)).
-Only derived data are committed: sagittal joint coordinates of one trial and one stride, in
-[`export/run.json`](export/run.json).
+Only derived data are committed: sagittal joint coordinates of one trial and one stride
+([`export/run.json`](export/run.json), also bundled in [`web/dist/main.js`](web/dist/main.js), with sample
+poses in [`export/test_vectors.json`](export/test_vectors.json)), and joint angles, gait metrics and figures
+of all the trials ([`results/`](results/), [`graphs/`](graphs/)). They stay under CMU's terms, not the MIT license.
 
 ## Project structure
 
@@ -194,4 +196,6 @@ data/           downloaded CMU files (git-ignored)
 ## License
 
 MIT, see [LICENSE](LICENSE). The vendored MediaPipe files in `web/vendor/mediapipe/` are under the Apache
-License 2.0 (their `LICENSE` and `NOTICE` are included). The CMU data are under CMU's terms above.
+License 2.0 (their `LICENSE` and `NOTICE` are included). The CMU data, and the data
+derived from them, are under CMU's terms above. The Inter subset in `fonts/` is under the SIL Open Font
+License 1.1 ([`fonts/OFL.txt`](fonts/OFL.txt)).
